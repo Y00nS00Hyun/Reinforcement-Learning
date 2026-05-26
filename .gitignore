@@ -1,0 +1,29 @@
+# Python 캐시
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 가상환경
+venv/
+env/
+.venv/
+.env
+
+# IDE / 에디터 설정
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 제출용 압축 파일 (다시 생성 가능)
+submission.zip
+*.zip
+
+# 자동 채점 임시 파일
+*.log
